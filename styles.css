@@ -474,12 +474,32 @@ section {
 .html-icon, .git-icon { color: #f15a24; }
 .css-icon { color: #2e9dd9; }
 .javascript-icon { color: #d4b40a; }
+.typescript-icon { color: #3178c6; }
 .react-icon { color: #61dafb; }
+.tailwind-icon { color: #38bdf8; }
+.vite-icon { color: #a855f7; }
 .node-icon { color: #83cd29; }
+.express-icon { color: #444444; }
+.fastapi-icon { color: #009688; }
+.socket-icon { color: #010101; }
+.jwt-icon { color: #d63aff; }
 .database-icon { color: #66b4e8; }
 .github-icon { color: #24292f; }
 .cpp-icon, .vscode-icon { color: #1d4ed8; }
 .python-icon { color: #3776ab; }
+.rag-icon { color: #6366f1; }
+.llm-icon { color: #0ea5e9; }
+.ocr-icon { color: #f59e0b; }
+.livekit-icon { color: #1fd5a3; }
+.prompt-icon { color: #8b5cf6; }
+.pandas-icon { color: #150458; }
+.numpy-icon { color: #4d77cf; }
+.matplotlib-icon { color: #11557c; }
+.seaborn-icon { color: #4c72b0; }
+.powerbi-icon { color: #f2c811; }
+.viz-icon { color: #2563eb; }
+.postgres-icon { color: #336791; }
+.prisma-icon { color: #2d3748; }
 .dsa-icon { color: #4f46e5; }
 .oop-icon { color: #7c3aed; }
 .dbms-icon { color: #0d9488; }
@@ -488,6 +508,10 @@ section {
 .api-icon { color: #6d28d9; }
 .sqlite-icon { color: #4a9ed8; }
 .mysql-icon { color: #00758f; }
+.postman-icon { color: #ff6c37; }
+.docker-icon { color: #2496ed; }
+.cursor-icon { color: #1d4ed8; }
+.jupyter-icon { color: #f37726; }
 
 /* Resume */
 .resume-section {
@@ -733,6 +757,33 @@ section {
 
 .personal-projects {
     background: var(--bg-alt);
+}
+
+.project-group + .project-group {
+    margin-top: 3.25rem;
+}
+
+.project-group-heading {
+    margin-top: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.project-group-heading h3 {
+    color: var(--primary);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.project-group-heading p {
+    margin-top: 0.35rem;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.project-group .projects-grid {
+    margin-top: 1.35rem;
 }
 
 /* Volunteering / experience cards */
